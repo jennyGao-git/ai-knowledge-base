@@ -1,0 +1,214 @@
+{
+  "source_file": "github-trending-2026-05-13.json",
+  "analyzed_at": "2026-05-13T23:30:00Z",
+  "skill": "tech-summary",
+  "count": 15,
+  "items": [
+    {
+      "title": "Austin1serb/agents-md",
+      "url": "https://github.com/Austin1serb/agents-md",
+      "refined_summary": "Agent 提示词与技能管理框架，提供结构化模板和技能加载机制。",
+      "highlights": [
+        "提供 Agent 提示词模板库，支持结构化管理和复用",
+        "内置技能加载机制，支持动态扩展 Agent 能力",
+        "专注 Agent 工作流的可复用性设计，降低开发门槛"
+      ],
+      "score": 7,
+      "score_reason": "解决 Agent 开发中的提示词管理痛点，工程实用性强，可直接用于项目",
+      "tags": ["agent-framework", "prompt-engineering", "skills-management", "workflow", "typescript"]
+    },
+    {
+      "title": "narcotic-sh/modafinil",
+      "url": "https://github.com/narcotic-sh/modafinil",
+      "refined_summary": "MacBook 合盖防休眠工具，让 Agent 后台持续运行不中断。",
+      "highlights": [
+        "系统级休眠控制，支持 MacBook 合盖场景",
+        "专为长时间 Agent 任务设计，解决自动休眠痛点",
+        "轻量级 Swift 实现，不影响系统性能"
+      ],
+      "score": 7,
+      "score_reason": "解决 Agent 开发者实际痛点，工程实用性强，提升开发体验",
+      "tags": ["macos", "agent-runtime", "sleep-prevention", "developer-tools", "swift"]
+    },
+    {
+      "title": "virgo777/buddyme",
+      "url": "https://github.com/virgo777/buddyme",
+      "refined_summary": "轻量级 Agent 框架，支持人格进化、技能加载和长期记忆。",
+      "highlights": [
+        "分层人格进化系统，Agent 可随交互演化个性",
+        "三级技能加载机制，灵活扩展 Agent 能力边界",
+        "心跳记忆系统，维持 Agent 持久化状态"
+      ],
+      "score": 6,
+      "score_reason": "技术思路新颖，人格进化和记忆系统有创新，但成熟度待验证",
+      "tags": ["agent-framework", "memory-system", "personality-evolution", "lightweight", "python"]
+    },
+    {
+      "title": "YoungZ365/SOD",
+      "url": "https://github.com/YoungZ365/SOD",
+      "refined_summary": "小模型 Agent 蒸馏方法，通过交互学习大模型推理能力。",
+      "highlights": [
+        "逐步策略蒸馏（Step-wise On-policy Distillation）算法",
+        "基于 PyTorch 的学术实现，可复现性强",
+        "探索小模型 Agent 的能力边界和训练范式"
+      ],
+      "score": 6,
+      "score_reason": "学术价值高，推动小模型 Agent 研究，但工程化程度较低",
+      "tags": ["knowledge-distillation", "small-language-model", "agent-training", "pytorch", "research"]
+    },
+    {
+      "title": "zhengkid/AutoTTS",
+      "url": "https://github.com/zhengkid/AutoTTS",
+      "refined_summary": "LLM 自我改进框架，通过测试时缩放提升推理质量。",
+      "highlights": [
+        "测试时缩放（Test-Time Scaling）机制，推理时动态优化",
+        "Agent 化的自动发现流程，减少人工干预",
+        "探索 LLM 自主优化新范式，有前沿研究价值"
+      ],
+      "score": 7,
+      "score_reason": "前沿研究方向，对 LLM 优化有实际参考价值，技术思路有启发性",
+      "tags": ["llm-optimization", "test-time-scaling", "self-improvement", "agent-based", "python"]
+    },
+    {
+      "title": "sghy1717/susurration",
+      "url": "https://github.com/sghy1717/susurration",
+      "refined_summary": "Agent 间信号网络协议，实现低延迟分布式协作。",
+      "highlights": [
+        "专为多 Agent 系统设计的通信协议",
+        "低延迟信号传递机制，支持实时协作",
+        "分布式 Agent 协作架构，可扩展性强"
+      ],
+      "score": 6,
+      "score_reason": "解决多 Agent 通信问题，但生态尚不成熟，需要更多实践验证",
+      "tags": ["multi-agent", "communication-protocol", "distributed-systems", "agent-network", "typescript"]
+    },
+    {
+      "title": "sleepinginsummer/agent-browser-cli",
+      "url": "https://github.com/sleepinginsummer/agent-browser-cli",
+      "refined_summary": "浏览器感知与控制 CLI，为 Agent 提供自动化能力。",
+      "highlights": [
+        "标签页扫描与切换控制，支持多标签管理",
+        "页面 JS 执行和 Cookie 管理，深度浏览器控制",
+        "截图和文件上传支持，完整的自动化能力"
+      ],
+      "score": 7,
+      "score_reason": "Agent 浏览器自动化的实用工具，解决实际开发需求",
+      "tags": ["browser-automation", "agent-tools", "cli", "web-scraping", "javascript"]
+    },
+    {
+      "title": "Sayhi-bzb/Agent-HTML",
+      "url": "https://github.com/Sayhi-bzb/Agent-HTML",
+      "refined_summary": "Agent 可视化 HTML 框架，快速构建交互界面。",
+      "highlights": [
+        "支持 Claude Code 等 AI 工具的前端展示",
+        "快速构建 Agent 交互界面，降低 UI 开发成本",
+        "HTML 原生实现，易于集成和定制"
+      ],
+      "score": 5,
+      "score_reason": "前端展示方案，价值相对有限，但对 Agent 可视化有参考意义",
+      "tags": ["agent-ui", "visualization", "html", "frontend", "claude"]
+    },
+    {
+      "title": "Isoform/yansu-skill",
+      "url": "https://github.com/Isoform/yansu-skill",
+      "refined_summary": "AI Agent 上下文注入技能，自动学习用户工作习惯。",
+      "highlights": [
+        "观察用户行为并提炼为知识，自动化上下文构建",
+        "一次提示后无需重复介绍，提升用户体验",
+        "个性化上下文注入机制，增强 Agent 适应性"
+      ],
+      "score": 7,
+      "score_reason": "解决 Agent 个性化问题，用户体验提升明显，有实际应用价值",
+      "tags": ["personalization", "context-injection", "user-behavior", "agent-skill", "ai-memory"]
+    },
+    {
+      "title": "huck012428-lab/prompt-atlas",
+      "url": "https://github.com/huck012428-lab/prompt-atlas",
+      "refined_summary": "提示词工程知识库，系统整理最佳实践。",
+      "highlights": [
+        "结构化提示词模板，覆盖多种场景",
+        "覆盖多种 AI 模型，适用性广",
+        "社区驱动的知识积累，持续更新"
+      ],
+      "score": 5,
+      "score_reason": "参考价值高，但非创新性项目，属于知识整理类",
+      "tags": ["prompt-engineering", "knowledge-base", "best-practices", "reference", "community"]
+    },
+    {
+      "title": "Ademking/SkillPrompts",
+      "url": "https://github.com/Ademking/SkillPrompts",
+      "refined_summary": "浏览器扩展，跨平台管理 AI 提示词。",
+      "highlights": [
+        "支持多个 AI 聊天平台，统一管理",
+        "提示词创建、组织和复用，提升效率",
+        "浏览器原生扩展实现，轻量级"
+      ],
+      "score": 5,
+      "score_reason": "实用工具，但技术门槛不高，属于效率提升类",
+      "tags": ["browser-extension", "prompt-management", "cross-platform", "productivity", "javascript"]
+    },
+    {
+      "title": "TehreemArbab/JazzCashMCP",
+      "url": "https://github.com/TehreemArbab/JazzCashMCP",
+      "refined_summary": "MCP 服务器，为 Agent 提供支付能力。",
+      "highlights": [
+        "MCP 协议在金融领域的应用案例",
+        "支持支付、查询和退款操作，功能完整",
+        "展示 MCP 协议的扩展性和应用场景"
+      ],
+      "score": 6,
+      "score_reason": "MCP 应用案例有参考价值，展示协议在垂直领域的应用潜力",
+      "tags": ["mcp", "payment", "fintech", "agent-tools", "typescript"]
+    },
+    {
+      "title": "rahilp/second-brain-cloudflare",
+      "url": "https://github.com/rahilp/second-brain-cloudflare",
+      "refined_summary": "基于 Cloudflare 的 AI 记忆层，支持 RAG 语义搜索。",
+      "highlights": [
+        "统一存储供 Claude、ChatGPT、Cursor 等多工具调用",
+        "RAG 语义搜索支持，智能检索知识",
+        "基于 Cloudflare 免费层，可自托管"
+      ],
+      "score": 7,
+      "score_reason": "解决 AI 记忆问题，架构设计优秀，多工具统一访问有实际价值",
+      "tags": ["rag", "ai-memory", "cloudflare", "semantic-search", "self-hosted"]
+    },
+    {
+      "title": "Cortex-Trading-Systems/polymarket-copy-trading-bot-clob-ai",
+      "url": "https://github.com/Cortex-Trading-Systems/polymarket-copy-trading-bot-clob-ai",
+      "refined_summary": "Polymarket AI 跟单机器人，集成 Claude 情绪分析。",
+      "highlights": [
+        "Claude 驱动的情绪分析，AI 辅助决策",
+        "亚 85ms 执行速度，高频交易级别",
+        "鲸鱼钱包实时跟单，跟踪大户动向"
+      ],
+      "score": 5,
+      "score_reason": "垂直领域应用，受众有限，但 AI 在金融领域的应用有参考价值",
+      "tags": ["trading-bot", "prediction-market", "sentiment-analysis", "claude", "polygon"]
+    },
+    {
+      "title": "863401402/image-provenance",
+      "url": "https://github.com/863401402/image-provenance",
+      "refined_summary": "AI 图片检测与水印干扰工具，纯客户端实现。",
+      "highlights": [
+        "AI 生成图片检测能力",
+        "水印标记破坏，保护溯源隐私",
+        "纯客户端实现，数据不外传"
+      ],
+      "score": 6,
+      "score_reason": "隐私保护需求日益增长，有实用价值，技术实现有创新",
+      "tags": ["ai-detection", "watermark", "privacy", "image-analysis", "client-side"]
+    }
+  ],
+  "trends": {
+    "common_themes": [
+      "Agent 框架与工具生态爆发，Top 15 中有 10+ 个 Agent 相关项目（框架、工具、协议、UI）",
+      "提示词工程成为独立赛道，多个项目专注提示词管理、复用和知识库建设",
+      "MCP 协议快速渗透，从支付到存储，正在成为 Agent 通信标准"
+    ],
+    "emerging_concepts": [
+      "Agent 记忆系统标准化：second-brain、buddyme 等项目探索 Agent 长期记忆方案，记忆层可能成为 Agent 基础设施",
+      "测试时缩放（Test-Time Scaling）：AutoTTS 等项目探索 LLM 推理时自我改进新范式，区别于传统训练时优化"
+    ]
+  }
+}

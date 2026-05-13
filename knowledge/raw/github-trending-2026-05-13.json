@@ -1,0 +1,113 @@
+{
+  "source": "github-trending",
+  "skill": "github-trending",
+  "collected_at": "2026-05-13T15:30:00Z",
+  "count": 15,
+  "items": [
+    {
+      "title": "Austin1serb/agents-md",
+      "url": "https://github.com/Austin1serb/agents-md",
+      "source": "github-trending",
+      "popularity": 96,
+      "summary": "Agent 提示词与技能管理框架，提供结构化的 Agent 提示词模板和技能加载机制，适合需要构建可复用 Agent 工作流的开发者参考。"
+    },
+    {
+      "title": "narcotic-sh/modafinil",
+      "url": "https://github.com/narcotic-sh/modafinil",
+      "source": "github-trending",
+      "popularity": 90,
+      "summary": "MacBook 合盖防休眠工具，让 AI Agent 在后台持续运行不中断，解决长时间任务执行时系统自动休眠的痛点。"
+    },
+    {
+      "title": "virgo777/buddyme",
+      "url": "https://github.com/virgo777/buddyme",
+      "source": "github-trending",
+      "popularity": 83,
+      "summary": "轻量级 Agent 框架，支持分层人格进化、三级技能加载和心跳记忆系统，适合构建有长期记忆的个性化 AI 伙伴。"
+    },
+    {
+      "title": "YoungZ365/SOD",
+      "url": "https://github.com/YoungZ365/SOD",
+      "source": "github-trending",
+      "popularity": 74,
+      "summary": "小语言模型 Agent 的逐步策略蒸馏方法，基于 PyTorch 实现，帮助小模型通过 Agent 交互学习大模型的推理能力。"
+    },
+    {
+      "title": "zhengkid/AutoTTS",
+      "url": "https://github.com/zhengkid/AutoTTS",
+      "source": "github-trending",
+      "popularity": 69,
+      "summary": "LLM 自我改进框架，通过 Agent 化的测试时缩放发现机制提升模型推理质量，探索 LLM 自主优化的新范式。"
+    },
+    {
+      "title": "sghy1717/susurration",
+      "url": "https://github.com/sghy1717/susurration",
+      "source": "github-trending",
+      "popularity": 66,
+      "summary": "Agent 间信号网络协议，实现多 Agent 系统的低延迟通信与协作，适合构建分布式 Agent 协作架构。"
+    },
+    {
+      "title": "sleepinginsummer/agent-browser-cli",
+      "url": "https://github.com/sleepinginsummer/agent-browser-cli",
+      "source": "github-trending",
+      "popularity": 64,
+      "summary": "浏览器感知与控制 CLI 工具，支持标签页扫描、页面 JS 执行、Cookie 管理和截图，为 Agent 提供浏览器自动化能力。"
+    },
+    {
+      "title": "Sayhi-bzb/Agent-HTML",
+      "url": "https://github.com/Sayhi-bzb/Agent-HTML",
+      "source": "github-trending",
+      "popularity": 63,
+      "summary": "Agent 可视化 HTML 框架，提供 Agent 交互界面的快速构建方案，支持 Claude Code 等 AI 工具的前端展示。"
+    },
+    {
+      "title": "Isoform/yansu-skill",
+      "url": "https://github.com/Isoform/yansu-skill",
+      "source": "github-trending",
+      "popularity": 63,
+      "summary": "AI Agent 上下文注入技能，观察用户工作习惯并提炼为知识，实现一次提示后无需重复介绍自己的个性化体验。"
+    },
+    {
+      "title": "huck012428-lab/prompt-atlas",
+      "url": "https://github.com/huck012428-lab/prompt-atlas",
+      "source": "github-trending",
+      "popularity": 61,
+      "summary": "提示词工程知识库，系统整理各类 AI 模型的最佳实践提示词，为 Prompt Engineer 提供结构化参考。"
+    },
+    {
+      "title": "Ademking/SkillPrompts",
+      "url": "https://github.com/Ademking/SkillPrompts",
+      "source": "github-trending",
+      "popularity": 59,
+      "summary": "浏览器扩展，支持在多个 AI 聊天平台创建、组织和复用自定义提示词，提升 AI 交互效率。"
+    },
+    {
+      "title": "TehreemArbab/JazzCashMCP",
+      "url": "https://github.com/TehreemArbab/JazzCashMCP",
+      "source": "github-trending",
+      "popularity": 55,
+      "summary": "巴基斯坦 JazzCash 移动支付平台的 MCP 服务器，为 AI Agent 提供支付、查询和退款能力，展示 MCP 在金融领域的应用。"
+    },
+    {
+      "title": "rahilp/second-brain-cloudflare",
+      "url": "https://github.com/rahilp/second-brain-cloudflare",
+      "source": "github-trending",
+      "popularity": 53,
+      "summary": "基于 Cloudflare 的 AI 记忆层，统一存储知识供 Claude、ChatGPT、Cursor 等工具调用，支持 RAG 语义搜索，免费可自托管。"
+    },
+    {
+      "title": "Cortex-Trading-Systems/polymarket-copy-trading-bot-clob-ai",
+      "url": "https://github.com/Cortex-Trading-Systems/polymarket-copy-trading-bot-clob-ai",
+      "source": "github-trending",
+      "popularity": 50,
+      "summary": "Polymarket 预测市场 AI 跟单交易机器人，集成 Claude 进行情绪分析，支持亚 85ms 执行和鲸鱼钱包实时跟单。"
+    },
+    {
+      "title": "863401402/image-provenance",
+      "url": "https://github.com/863401402/image-provenance",
+      "source": "github-trending",
+      "popularity": 49,
+      "summary": "AI 图片检测与水印干扰工具包，纯客户端实现，可识别 AI 生成图片并破坏水印标记，保护图片溯源隐私。"
+    }
+  ]
+}
