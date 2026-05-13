@@ -1,0 +1,27 @@
+{
+  "id": "2026-05-12-example-article",
+  "title": "示例文章标题",
+  "source": "github-trending|hackernews|arxiv|huggingface",
+  "url": "https://example.com/article",
+  "collected_at": "2026-05-12T00:00:00Z",
+  "summary": "这是文章的中文摘要，描述文章的主要内容、技术亮点和潜在影响。",
+  "tags": ["large-language-model", "agent", "open-source"],
+  "relevance_score": 0.85,
+  "metadata": {
+    "original_id": "原始ID",
+    "author": "作者",
+    "published_at": "发布时间",
+    "language": "en|zh",
+    "category": "分类",
+    "stars": 1000,
+    "forks": 100,
+    "downloads": 5000,
+    "likes": 200
+  },
+  "analysis": {
+    "key_points": ["关键点1", "关键点2", "关键点3"],
+    "technical_highlights": ["技术亮点1", "技术亮点2"],
+    "potential_impact": "潜在影响分析",
+    "related_projects": ["相关项目1", "相关项目2"]
+  }
+}
